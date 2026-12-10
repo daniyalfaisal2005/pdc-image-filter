@@ -1,0 +1,23 @@
+PDC IMAGE FILTER — UBUNTU QUICK START
+
+1. Extract this project folder inside your Ubuntu home folder.
+2. Open a terminal in the pdc-image-filter folder.
+3. Run:
+
+   bash setup_ubuntu.sh
+   bash run_gui.sh
+
+4. Select data/demo in the GUI to try it immediately.
+5. Download and prepare the approved DIV2K subset:
+
+   python3 scripts/prepare_dataset.py
+
+6. Select data/prepared in the GUI.
+7. Read README.md for benchmark commands and reporting instructions.
+
+The setup installs Ubuntu packages using sudo and needs Internet access.
+The project includes source code, stb headers, demo images, tests and scripts.
+The DIV2K archive is downloaded separately.
+
+Study docs/CODE_GUIDE.md before the viva. Use docs/REPORT_TEMPLATE.md to
+write the report after measuring performance on your actual VM.

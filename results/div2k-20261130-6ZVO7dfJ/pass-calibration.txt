@@ -1,0 +1,1 @@
+Pass count: 2 (pilot target: at least 0.5 seconds of filtering per batch at the fastest configuration)

@@ -1,0 +1,17 @@
+{
+  "retrieved_utc": "2026-09-27T10:17:21.927548+00:00",
+  "files": {
+    "LICENSE.stb": {
+      "url": "https://raw.githubusercontent.com/nothings/stb/master/LICENSE",
+      "sha256": "bebfe904b14301657e4e5d655c811d51fd31b97c455b9cc2d8600d6bac6cff63"
+    },
+    "stb_image.h": {
+      "url": "https://raw.githubusercontent.com/nothings/stb/master/stb_image.h",
+      "sha256": "594c2fe35d49488b4382dbfaec8f98366defca819d916ac95becf3e75f4200b3"
+    },
+    "stb_image_write.h": {
+      "url": "https://raw.githubusercontent.com/nothings/stb/master/stb_image_write.h",
+      "sha256": "cbd5f0ad7a9cf4468affb36354a1d2338034f2c12473cf1a8e32053cb6914a05"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+blur    parallel   threads=4 trial=1: 1.269389s
+blur    sequential threads=1 trial=1: 4.510015s
+blur    parallel   threads=2 trial=1: 2.330958s
+blur    parallel   threads=1 trial=1: 4.602309s
+sharpen parallel   threads=4 trial=1: 0.463512s
+sharpen sequential threads=1 trial=1: 1.416579s
+sharpen parallel   threads=2 trial=1: 0.695224s
+sharpen parallel   threads=1 trial=1: 1.226691s
+edge    parallel   threads=4 trial=1: 0.460095s
+edge    sequential threads=1 trial=1: 1.304835s
+edge    parallel   threads=2 trial=1: 0.638269s
+edge    parallel   threads=1 trial=1: 1.239511s
+Results: /home/vboxuser/pdc-image-filter-ubuntu/pdc-image-filter/results/div2k-20261130-6ZVO7dfJ/pilot
+Create graphs: python3 scripts/plot_results.py "/home/vboxuser/pdc-image-filter-ubuntu/pdc-image-filter/results/div2k-20261130-6ZVO7dfJ/pilot/raw.csv"

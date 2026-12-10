@@ -1,0 +1,43 @@
+{
+  "platform": "Linux-7.0.0-34-generic-x86_64-with-glibc2.43",
+  "compiler": "gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0",
+  "mpi_launcher": "HYDRA build details:\n    Version:                                 5.0.2\n    Release Date:                            Fri Sep 25 20:45:26 UTC 2026\n    CC:                              cc\n    Configure options:                       --with-device=ch4:ucx,ofi --with-pm=hydra:gforker\n    Process Manager:                         pmi\n    Launchers available:                     ssh rsh fork slurm ll lsf sge manual persist\n    Topology libraries available:            hwloc\n    Resource management kernels available:   user slurm ll lsf sge pbs cobalt\n    Demux engines available:                 poll select\n",
+  "images": [
+    "/home/vboxuser/pdc-image-filter-ubuntu/pdc-image-filter/data/prepared-1920x1080/0801.png",
+    "/home/vboxuser/pdc-image-filter-ubuntu/pdc-image-filter/data/prepared-1920x1080/0802.png",
+    "/home/vboxuser/pdc-image-filter-ubuntu/pdc-image-filter/data/prepared-1920x1080/0803.png",
+    "/home/vboxuser/pdc-image-filter-ubuntu/pdc-image-filter/data/prepared-1920x1080/0804.png",
+    "/home/vboxuser/pdc-image-filter-ubuntu/pdc-image-filter/data/prepared-1920x1080/0805.png",
+    "/home/vboxuser/pdc-image-filter-ubuntu/pdc-image-filter/data/prepared-1920x1080/0806.png",
+    "/home/vboxuser/pdc-image-filter-ubuntu/pdc-image-filter/data/prepared-1920x1080/0807.png",
+    "/home/vboxuser/pdc-image-filter-ubuntu/pdc-image-filter/data/prepared-1920x1080/0808.png",
+    "/home/vboxuser/pdc-image-filter-ubuntu/pdc-image-filter/data/prepared-1920x1080/0809.png",
+    "/home/vboxuser/pdc-image-filter-ubuntu/pdc-image-filter/data/prepared-1920x1080/0810.png"
+  ],
+  "trials": 5,
+  "warmups": 1,
+  "passes": 1,
+  "blur_size": 7,
+  "configurations": [
+    [
+      "sequential",
+      1,
+      1
+    ],
+    [
+      "parallel",
+      1,
+      4
+    ],
+    [
+      "hybrid",
+      2,
+      2
+    ],
+    [
+      "hybrid",
+      4,
+      1
+    ]
+  ]
+}
